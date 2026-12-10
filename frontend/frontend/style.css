@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  color: #38bdf8;
+  margin-bottom: 0.5rem;
+}
+
+.upload-box, .card {
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #334155;
+}
+
+.upload-box {
+  text-align: center;
+}
+
+button {
+  background: #0284c7;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 0.3rem;
+}
+
+button:hover {
+  background: #0369a1;
+}
+
+.hidden {
+  display: none;
+}
+
+.stem-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  margin-top: 0.6rem;
+}
+
+.stem-row a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.rec-item {
+  background: #0f172a;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  margin-top: 0.6rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.badge {
+  background: #10b981;
+  color: #064e3b;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 0.85rem;
+}
