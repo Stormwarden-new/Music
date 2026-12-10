@@ -1,0 +1,9 @@
+stem-and-riddim-studio/
+├── README.md
+├── backend/
+│   ├── requirements.txt
+│   └── app.py
+└── frontend/
+    ├── index.html
+    ├── style.css
+    └── script.js
