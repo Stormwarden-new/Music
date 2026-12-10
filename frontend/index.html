@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stem & Riddim Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎛️ Stem & Riddim Studio</h1>
+      <p>Isolate vocals, drums & bass to build your own tracks—and discover matching rhythms.</p>
+    </header>
+
+    <section class="upload-box">
+      <input type="file" id="audioInput" accept=".mp3,.wav,.ogg,.flac" />
+      <button id="uploadBtn" onclick="uploadSong()">Isolate Stems & Analyze</button>
+      <p id="statusText"></p>
+    </section>
+
+    <section id="results" class="hidden">
+      <div class="card">
+        <h2>📊 Track DNA</h2>
+        <p><strong>Detected BPM:</strong> <span id="bpmDisplay">--</span></p>
+        <p><strong>Energy Level:</strong> <span id="energyDisplay">--</span></p>
+      </div>
+
+      <div class="card">
+        <h2>🎚️ Isolated Stems (Interactive Mixer)</h2>
+        <div class="mixer-controls">
+          <button onclick="playAll()">▶️ Play All Stems</button>
+          <button onclick="stopAll()">⏹️ Stop</button>
+        </div>
+        <div id="stemsList" class="stems-grid"></div>
+      </div>
+
+      <div class="card">
+        <h2>🔥 Similar Beats & Rhythms</h2>
+        <div id="recommendationsList"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
